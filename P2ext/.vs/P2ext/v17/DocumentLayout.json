@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\controllers\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\controllers\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\models\\p1extcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\models\\p1extcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p2ext\\p2ext\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213DD7A8-D4D1-4531-BCD5-8961306D1450}|P2ext\\P2ext.csproj|solutionrelative:p2ext\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "P2ext\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "P2ext\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T06:37:54.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Controllers\\Login.cs",
+              "RelativeDocumentMoniker": "P2ext\\Controllers\\Login.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Controllers\\Login.cs",
+              "RelativeToolTip": "P2ext\\Controllers\\Login.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:27:52.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "P2ext\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "P2ext\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T06:18:57.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "P2ext\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "P2ext\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:04:36.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Program.cs",
+              "RelativeDocumentMoniker": "P2ext\\Program.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Program.cs",
+              "RelativeToolTip": "P2ext\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:00:18.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\appsettings.json",
+              "RelativeDocumentMoniker": "P2ext\\appsettings.json",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\appsettings.json",
+              "RelativeToolTip": "P2ext\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T06:00:15.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Models\\User.cs",
+              "RelativeDocumentMoniker": "P2ext\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Models\\User.cs",
+              "RelativeToolTip": "P2ext\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:59:42.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "P1extContext.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Models\\P1extContext.cs",
+              "RelativeDocumentMoniker": "P2ext\\Models\\P1extContext.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\P2ext\\P2ext\\Models\\P1extContext.cs",
+              "RelativeToolTip": "P2ext\\Models\\P1extContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:59:20.647Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

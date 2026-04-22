@@ -1,0 +1,6 @@
+@p4ext_HostAddress = http://localhost:5164
+
+GET {{p4ext_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

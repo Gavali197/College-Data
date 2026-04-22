@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Migrations\\20260422032802_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:p4ext\\Migrations\\20260422032802_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\models\\empcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\models\\empcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\p4ext.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\p4ext.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|c:\\users\\digit\\desktop\\exam\\msc ict 2\\internal c#\\p4ext\\p4ext\\models\\employeelisr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{666AF999-CD42-45B6-98CD-0105D49E5214}|p4ext\\p4ext.csproj|solutionrelative:p4ext\\models\\employeelisr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "p4ext\\Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "p4ext\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:31:09.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "p4ext\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "p4ext\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:29:37.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260422032802_initial.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Migrations\\20260422032802_initial.cs",
+              "RelativeDocumentMoniker": "p4ext\\Migrations\\20260422032802_initial.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Migrations\\20260422032802_initial.cs",
+              "RelativeToolTip": "p4ext\\Migrations\\20260422032802_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:28:02.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "p4ext\\models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "p4ext\\models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:21:07.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "p4ext",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\p4ext.csproj",
+              "RelativeDocumentMoniker": "p4ext\\p4ext.csproj",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\p4ext.csproj",
+              "RelativeToolTip": "p4ext\\p4ext.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-22T03:18:32.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\appsettings.json",
+              "RelativeDocumentMoniker": "p4ext\\appsettings.json",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\appsettings.json",
+              "RelativeToolTip": "p4ext\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T03:06:21.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpCategory.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\models\\EmpCategory.cs",
+              "RelativeDocumentMoniker": "p4ext\\models\\EmpCategory.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\models\\EmpCategory.cs",
+              "RelativeToolTip": "p4ext\\models\\EmpCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:10:49.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Program.cs",
+              "RelativeDocumentMoniker": "p4ext\\Program.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\Program.cs",
+              "RelativeToolTip": "p4ext\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:15:02.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeLisr.cs",
+              "DocumentMoniker": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\models\\EmployeeLisr.cs",
+              "RelativeDocumentMoniker": "p4ext\\models\\EmployeeLisr.cs",
+              "ToolTip": "C:\\Users\\digit\\Desktop\\Exam\\MSC ICT 2\\Internal C#\\p4ext\\p4ext\\models\\EmployeeLisr.cs",
+              "RelativeToolTip": "p4ext\\models\\EmployeeLisr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:09:46.572Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
