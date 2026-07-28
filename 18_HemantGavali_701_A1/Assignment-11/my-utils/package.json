@@ -1,0 +1,8 @@
+{
+  "name": "my-simple-utils-12345",
+  "version": "1.0.0",
+  "description": "Simple utility package",
+  "main": "index.js",
+  "author": "Your Name",
+  "license": "ISC"
+}
