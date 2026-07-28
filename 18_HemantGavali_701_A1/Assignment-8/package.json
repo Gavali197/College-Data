@@ -1,0 +1,14 @@
+{
+  "name": "assignment-8",
+  "version": "1.0.0",
+  "description": "NodeJS Assignment 8",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "test": "node test.js",
+    "start": "node server.js",
+    "hello": "echo Hello NodeJS",
+    "info": "node -v",
+    "author": "echo Developed by Student"
+  }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Assignment 1</title>
+</head>
+
+<body>
+
+    <h1>NodeJS AJAX Demo</h1>
+
+    <button onclick="getHello()">Get Message</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function getHello() {
+            fetch("/gethello")
+                .then(res => res.text())
+                .then(data => {
+                    document.getElementById("result").innerHTML = data;
+                })
+                .catch(err => console.log(err));
+        }
+    </script>
+
+</body>
+
+</html>
