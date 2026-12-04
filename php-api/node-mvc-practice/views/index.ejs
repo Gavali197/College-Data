@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PHP SQL → Node.js MVC + EJS</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 30px auto; padding: 0 16px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    .form-box { margin-top: 24px; padding: 16px; border: 1px solid #ddd; background: #fafafa; }
+    .msg-ok { color: #155724; background: #d4edda; padding: 8px; margin-bottom: 12px; }
+    .msg-err { color: #721c24; background: #f8d7da; padding: 8px; margin-bottom: 12px; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    select, input, button { margin-top: 4px; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1>SQL Items (Fetched via PHP) in EJS</h1>
+
+  <% if (flashMessage) { %>
+    <div class="msg-ok"><%= flashMessage %></div>
+  <% } %>
+  <% if (errorMessage) { %>
+    <div class="msg-err"><%= errorMessage %></div>
+  <% } %>
+
+  <!-- Filter form (GET) -->
+  <form method="GET" action="/">
+    <label for="category">Filter by Category (from PHP SQL):</label>
+    <select name="category" id="category" onchange="this.form.submit()">
+      <option value="ALL" <%= selectedCategory === 'ALL' ? 'selected' : '' %>>ALL</option>
+      <option value="Docs" <%= selectedCategory === 'Docs' ? 'selected' : '' %>>Docs</option>
+      <option value="Study" <%= selectedCategory === 'Study' ? 'selected' : '' %>>Study</option>
+      <option value="Design" <%= selectedCategory === 'Design' ? 'selected' : '' %>>Design</option>
+    </select>
+  </form>
+
+  <!-- Table of SQL rows -->
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Dropbox Path</th>
+        <th>Category</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% if (sqlItems.length === 0) { %>
+        <tr><td colspan="4">No records found.</td></tr>
+      <% } %>
+      <% sqlItems.forEach(item => { %>
+        <tr>
+          <td><%= item.id %></td>
+          <td><%= item.title %></td>
+          <td><code><%= item.dropbox_path %></code></td>
+          <td><%= item.category %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+
+  <!-- Action Form using SQL-fetched Dropbox paths (POST) -->
+  <div class="form-box">
+    <h2>Action Form (Node.js MVC POST)</h2>
+    <form method="POST" action="/submit?category=<%= encodeURIComponent(selectedCategory) %>">
+      <label for="selectedDropboxPath">Choose Dropbox Path from SQL:</label>
+      <select name="selectedDropboxPath" id="selectedDropboxPath" required>
+        <option value="">-- Select a path --</option>
+        <% sqlItems.forEach(item => { %>
+          <option value="<%= item.dropbox_path %>">
+            <%= item.title %> (<%= item.dropbox_path %>)
+          </option>
+        <% }) %>
+      </select>
+
+      <label for="priority">Priority:</label>
+      <select name="priority" id="priority">
+        <option value="Normal">Normal</option>
+        <option value="High">High</option>
+      </select>
+
+      <label for="customNote">Task / Note:</label>
+      <input type="text" name="customNote" id="customNote" placeholder="e.g., Verify latest sync" required />
+
+      <br />
+      <button type="submit">Submit to MVC Controller</button>
+    </form>
+  </div>
+
+  <% if (submissions.length > 0) { %>
+    <h3>Submitted Form Entries</h3>
+    <ul>
+      <% submissions.forEach(sub => { %>
+        <li>
+          <strong>[<%= sub.priority %>]</strong> <code><%= sub.selectedDropboxPath %></code> — <%= sub.customNote %>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+</body>
+</html>
