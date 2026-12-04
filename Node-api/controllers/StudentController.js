@@ -1,5 +1,6 @@
 const student = require("../models/Student");
 const bcrypt = require("bcrypt");
+const session = require("express-session")
 
 exports.Register = async (req, res, next) => {
     try {
@@ -16,7 +17,7 @@ exports.Register = async (req, res, next) => {
             return res.status(500).send("failed to post data")
         }
 
-        return res.redirect("/login")
+        return res.redirect("/")
     } catch (err) {
         next(err)
     }
@@ -29,12 +30,13 @@ exports.login = async(req, res, next) =>{
         const isExited = await student.findOne({email});
 
         if(!isExited){
-            return res.status(400).send("email is not exited required register")
+            return res.status(400).send("invalid email")
         }
         const checkPass = await bcrypt.compare(password, isExited.password);
-        if(!check){
+        if(!checkPass){
             return res.status(400).send("password does not match");
         }
+        req.session.student = {id: isExited.id, name: isExited.name, email: isExited.email};
         return res.redirect("/dashboard");
     }catch(err){
         next(err)
