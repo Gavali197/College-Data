@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(session({
     secret:"hello123",
     resave: false,
-    saveUninitialized: true, 
+    saveUninitialized: false, 
     cookie: {
         maxAge: 1000 * 60 * 60 * 24, // 1 day
         httpOnly: true,
