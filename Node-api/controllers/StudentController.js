@@ -42,3 +42,16 @@ exports.login = async(req, res, next) =>{
         next(err)
     }
 }
+
+exports.logout = (req, res, next)=>{
+    try{
+        req.session.destroy((err)=>{
+            if(err) return res.send("logout failed");
+
+            res.clearCookie("connect.sid");
+            res.redirect("/");
+        })
+    }catch(err){
+        next(err)
+    }
+}
