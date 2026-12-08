@@ -1,23 +1,22 @@
 <?php
-// header("")
-$host = "localhost";
-$db = "phpDb";
-$user = "root";
-$pass = "";
+$conn = mysqli_connect(
+    "localhost",
+    "root",
+    "",
+    "practice_db"
+);
 
-$dsn = "mysql:host=$host;dbname=$db";
-$option=[
-    PDO::ATTR_ERRMODE   =>  PDO::ERRMODE_EXCEPTION,
-    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-];
+$sql = "SELECT * FROM dropbox";
 
-try{
-    $pdo = new PDO($dsn, $user, $pass, $option);
-    $category = $_GET['category'] ?? '';
+$result = mysqli_query($conn, $sql);
 
-    if($category != '' && $category !== 'ALL'){
-        $stmt = $pdo->prepare('')
-    }
+$data = [];
+
+while ($row = mysqli_fetch_assoc($result)) {
+    $data[] = $row;
 }
 
+header("Content-Type: application/json");
+
+echo json_encode($data);
 ?>

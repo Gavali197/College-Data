@@ -21,6 +21,6 @@ app.use(session({
 }));
 
 app.use("/", router);
-app.listen(3001, ()=>{
-    console.log("server running on 3001");
+app.listen(3002, ()=>{
+    console.log("server running on 3002");
 })

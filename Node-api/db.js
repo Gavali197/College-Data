@@ -9,4 +9,4 @@ const dbConnect = async()=>{
     console.log("connection successfully with database");
 }
 
-module.exports = dbConnect;
+module.exports = dbConnect; 
