@@ -2,11 +2,11 @@
 $conn = mysqli_connect(
     "localhost",
     "root",
-    "",
+    "root",
     "practice_db"
 );
 
-$sql = "SELECT * FROM dropbox";
+$sql = "SELECT * FROM categories";
 
 $result = mysqli_query($conn, $sql);
 

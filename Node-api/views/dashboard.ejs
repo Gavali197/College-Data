@@ -1,29 +1,60 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
 </head>
 <body>
-    <!-- <h1>Hello user </h1> -->
-     <h1>Hello <%= student.name %></h1>
+
+    <h1>Hello <%= student.name %></h1>
 
     <h3>Student ID: <%= student.id %></h3>
-
     <h3>Email: <%= student.email %></h3>
 
-    <select name="student" id="">
-        <% dropbox.forEach((e) => { %>
+    <hr>
 
-    <option value="<%= e.id %>">
-        <%= e.category %>
-    </option>
+    <form action="/dashboard" method="GET">
 
-<% }) %>
+        <h3>Select Category</h3>
+
+        <select name="category" onchange="this.form.submit()">
+
+            <option value="">Select Category</option>
+
+            <% dropbox.forEach((e) => { %>
+
+                <option value="<%= e.id %>"
+                    <%= selectedCategory == e.id ? "selected" : "" %>>
+
+                    <%= e.category %>
+
+                </option>
+
+            <% }) %>
+
+        </select>
+
+    </form>
+
+    <h3>Select Product</h3>
+
+    <select>
+
+        <option value="">Select Product</option>
+
+        <% products.forEach((e) => { %>
+
+            <option value="<%= e.id %>">
+                <%= e.product_name %> - ₹<%= e.price %>
+            </option>
+
+        <% }) %>
+
     </select>
 
-    <a href="/logout" style="text-decoration: none; color: black;">logout</a>
-    <!-- <button></button> -->
+    <br><br>
+
+    <a href="/logout">Logout</a>
+
 </body>
 </html>
